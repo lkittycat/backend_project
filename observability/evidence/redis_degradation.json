@@ -1,0 +1,34 @@
+{
+  "redis_down_ready": {
+    "code": 200,
+    "body": {
+      "status": "degraded",
+      "dependencies": {
+        "postgresql": "ok",
+        "redis": "unavailable"
+      }
+    },
+    "seconds": 0.025001709000207484
+  },
+  "redis_down_prediction": {
+    "code": 200,
+    "body": false,
+    "seconds": 0.25228762498591095
+  },
+  "redis_restored_ready": {
+    "code": 200,
+    "body": {
+      "status": "ok",
+      "dependencies": {
+        "postgresql": "ok",
+        "redis": "ok"
+      }
+    },
+    "seconds": 0.015319500002078712
+  },
+  "redis_restored_prediction": {
+    "code": 200,
+    "body": false,
+    "seconds": 0.005412208032794297
+  }
+}

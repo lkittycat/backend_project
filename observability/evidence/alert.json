@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "SimplePredictErrorBudgetBurn",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "5xx fraction exceeds 7.2% on both 1h and 5m windows. Inspect model errors/timeouts and PostgreSQL.",
+          "summary": "/simple_predict burns its availability budget faster than 14.4x"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-20T19:49:00.121313592Z",
+        "value": "1.982484638745674e-01"
+      }
+    ]
+  },
+  "captured_at": "2026-12-20T19:50:02.276633+00:00"
+}

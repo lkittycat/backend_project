@@ -1,0 +1,20 @@
+groups:
+  - name: moderation-slo
+    rules:
+      - alert: SimplePredictErrorBudgetBurn
+        expr: |
+          (
+            sum(rate(http_requests_total{job="api",method="POST",path="/simple_predict",status=~"5.."}[1h]))
+            / sum(rate(http_requests_total{job="api",method="POST",path="/simple_predict"}[1h])) > 14.4 * 0.005
+          )
+          and
+          (
+            sum(rate(http_requests_total{job="api",method="POST",path="/simple_predict",status=~"5.."}[5m]))
+            / sum(rate(http_requests_total{job="api",method="POST",path="/simple_predict"}[5m])) > 14.4 * 0.005
+          )
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: '/simple_predict burns its availability budget faster than 14.4x'
+          description: '5xx fraction exceeds 7.2% on both 1h and 5m windows. Inspect model errors/timeouts and PostgreSQL.'

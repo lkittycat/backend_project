@@ -1,0 +1,3 @@
+# Replace both paths with the absolute paths on the host.
+*/5 * * * * cd /absolute/path/to/backend_project && /absolute/path/to/backend_project/.venv/bin/python -m jobs.moderation_monitor
+0 3 * * * cd /absolute/path/to/backend_project && /absolute/path/to/backend_project/.venv/bin/python -m jobs.cleanup

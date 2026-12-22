@@ -1,0 +1,81 @@
+{
+  "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+  "request": {
+    "item_id": 1
+  },
+  "response": {
+    "task_id": 1,
+    "status": "pending"
+  },
+  "result": {
+    "task_id": 1,
+    "status": "completed",
+    "is_violation": false,
+    "error_message": null
+  },
+  "logs": {
+    "api": [
+      {
+        "timestamp": "2026-12-22T12:41:19.553716+00:00",
+        "level": "INFO",
+        "logger": "repositories.tasks",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "Moderation task added to outbox",
+        "task_id": 1,
+        "event_id": "62ea61b2-b2aa-4d05-9560-ab53a8645c22"
+      },
+      {
+        "timestamp": "2026-12-22T12:41:19.561971+00:00",
+        "level": "INFO",
+        "logger": "uvicorn.access",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "127.0.0.1:33242 - \"POST /async_predict HTTP/1.1\" 200"
+      },
+      {
+        "timestamp": "2026-12-22T12:41:19.562342+00:00",
+        "level": "INFO",
+        "logger": "tracing",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "HTTP request completed",
+        "method": "POST",
+        "path": "/async_predict",
+        "status": 200
+      }
+    ],
+    "relay": [
+      {
+        "timestamp": "2026-12-22T12:41:19.869462+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "Outbox event published to Kafka",
+        "event_id": "62ea61b2-b2aa-4d05-9560-ab53a8645c22"
+      }
+    ],
+    "worker": [
+      {
+        "timestamp": "2026-12-22T12:41:19.868781+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "Kafka message received"
+      },
+      {
+        "timestamp": "2026-12-22T12:41:19.933356+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "Moderation result saved",
+        "task_id": 1,
+        "event_id": "62ea61b2-b2aa-4d05-9560-ab53a8645c22"
+      },
+      {
+        "timestamp": "2026-12-22T12:41:19.933704+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "bonus-0d2024a4e5ab4028906dce93d575b63d",
+        "message": "Kafka message handled"
+      }
+    ]
+  }
+}

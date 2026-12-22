@@ -1,0 +1,721 @@
+{
+  "unlimited": {
+    "capacity": 0,
+    "rate": 750,
+    "duration": "30s",
+    "start": 1797796797.15647,
+    "end": 1797796834.090858,
+    "peak_model_in_flight": 282.0,
+    "recovery": [
+      {
+        "seconds_after_load": 0.4237938339356333,
+        "errors": 0,
+        "p99_ms": 322.83037493471056,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "seconds_after_load": 1.3394156669965014,
+        "errors": 0,
+        "p99_ms": 320.07858296856284,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "seconds_after_load": 2.3087677089497447,
+        "errors": 0,
+        "p99_ms": 304.0139999939129,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "seconds_after_load": 3.3580056249629706,
+        "errors": 0,
+        "p99_ms": 346.50416707154363,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "seconds_after_load": 4.341829583980143,
+        "errors": 0,
+        "p99_ms": 326.4067090349272,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      }
+    ],
+    "samples": [
+      {
+        "time": 1797796797.158157,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796797.6630259,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796798.167098,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796798.676157,
+        "model_in_flight": 136.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796799.1901739,
+        "model_in_flight": 139.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796799.700135,
+        "model_in_flight": 44.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796800.239404,
+        "model_in_flight": 250.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796800.753851,
+        "model_in_flight": 131.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796801.2588532,
+        "model_in_flight": 132.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796801.7649379,
+        "model_in_flight": 132.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796802.2710662,
+        "model_in_flight": 133.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796802.775079,
+        "model_in_flight": 119.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796803.27954,
+        "model_in_flight": 138.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796803.783521,
+        "model_in_flight": 137.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796804.288051,
+        "model_in_flight": 136.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796804.7920809,
+        "model_in_flight": 159.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796805.3093781,
+        "model_in_flight": 70.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796805.9454532,
+        "model_in_flight": 150.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796806.453534,
+        "model_in_flight": 150.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796806.964392,
+        "model_in_flight": 152.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796807.4699142,
+        "model_in_flight": 37.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796808.00509,
+        "model_in_flight": 19.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796808.6510038,
+        "model_in_flight": 282.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796809.159156,
+        "model_in_flight": 153.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796809.6828291,
+        "model_in_flight": 45.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796810.248058,
+        "model_in_flight": 125.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796810.776268,
+        "model_in_flight": 85.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796811.3164558,
+        "model_in_flight": 131.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796811.830902,
+        "model_in_flight": 117.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796812.3382049,
+        "model_in_flight": 178.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796812.8611379,
+        "model_in_flight": 240.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796813.376271,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796814.06923,
+        "model_in_flight": 42.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796814.642957,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796815.4443479,
+        "model_in_flight": 98.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796815.9585311,
+        "model_in_flight": 186.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796816.4629812,
+        "model_in_flight": 128.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796816.966272,
+        "model_in_flight": 140.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796817.469504,
+        "model_in_flight": 134.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796817.972949,
+        "model_in_flight": 122.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796818.47798,
+        "model_in_flight": 126.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796818.981905,
+        "model_in_flight": 135.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796819.486777,
+        "model_in_flight": 114.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796819.9925802,
+        "model_in_flight": 132.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796820.49915,
+        "model_in_flight": 119.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796821.005364,
+        "model_in_flight": 128.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796821.5159419,
+        "model_in_flight": 133.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796822.019547,
+        "model_in_flight": 131.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796822.523284,
+        "model_in_flight": 133.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796823.0382972,
+        "model_in_flight": 95.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796823.564167,
+        "model_in_flight": 130.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796824.070455,
+        "model_in_flight": 41.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796824.663481,
+        "model_in_flight": 146.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796825.172268,
+        "model_in_flight": 117.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796825.6773849,
+        "model_in_flight": 131.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796826.181319,
+        "model_in_flight": 137.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796826.6857479,
+        "model_in_flight": 137.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796827.1903832,
+        "model_in_flight": 125.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796827.6968908,
+        "model_in_flight": 132.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796828.200615,
+        "model_in_flight": 138.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796828.705385,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796829.219821,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      }
+    ]
+  },
+  "limited": {
+    "capacity": 32,
+    "rate": 750,
+    "duration": "30s",
+    "start": 1797796834.867242,
+    "end": 1797796871.985209,
+    "peak_model_in_flight": 32.0,
+    "recovery": [
+      {
+        "seconds_after_load": 0.3602874999633059,
+        "errors": 0,
+        "p99_ms": 317.2201670240611,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 16621.0
+      },
+      {
+        "seconds_after_load": 1.3357172920368612,
+        "errors": 0,
+        "p99_ms": 328.5155419725925,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 16621.0
+      },
+      {
+        "seconds_after_load": 2.3736610839841887,
+        "errors": 0,
+        "p99_ms": 364.2572909593582,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 16621.0
+      },
+      {
+        "seconds_after_load": 3.3403852919582278,
+        "errors": 0,
+        "p99_ms": 327.9086669208482,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 16621.0
+      },
+      {
+        "seconds_after_load": 4.3352874589618295,
+        "errors": 0,
+        "p99_ms": 325.6373329786584,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 16621.0
+      }
+    ],
+    "samples": [
+      {
+        "time": 1797796834.8716521,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796835.3752162,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796835.883415,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796836.3925881,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 0.0
+      },
+      {
+        "time": 1797796836.913589,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 73.0
+      },
+      {
+        "time": 1797796837.9462452,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 379.0
+      },
+      {
+        "time": 1797796838.460381,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 600.0
+      },
+      {
+        "time": 1797796838.967564,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 1167.0
+      },
+      {
+        "time": 1797796839.475248,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 1458.0
+      },
+      {
+        "time": 1797796839.98127,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 1744.0
+      },
+      {
+        "time": 1797796840.485214,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 2037.0
+      },
+      {
+        "time": 1797796840.993163,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 2313.0
+      },
+      {
+        "time": 1797796841.4969358,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 2599.0
+      },
+      {
+        "time": 1797796842.0015879,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 2891.0
+      },
+      {
+        "time": 1797796842.513244,
+        "model_in_flight": 30.0,
+        "model_rejected_total": 3169.0
+      },
+      {
+        "time": 1797796843.018743,
+        "model_in_flight": 30.0,
+        "model_rejected_total": 3381.0
+      },
+      {
+        "time": 1797796843.541761,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 3768.0
+      },
+      {
+        "time": 1797796844.051508,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 4052.0
+      },
+      {
+        "time": 1797796844.5632331,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 4363.0
+      },
+      {
+        "time": 1797796845.067858,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 4645.0
+      },
+      {
+        "time": 1797796845.575156,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 4932.0
+      },
+      {
+        "time": 1797796846.078599,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 5233.0
+      },
+      {
+        "time": 1797796846.58328,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 5520.0
+      },
+      {
+        "time": 1797796847.088367,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 5812.0
+      },
+      {
+        "time": 1797796847.593209,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 6093.0
+      },
+      {
+        "time": 1797796848.098882,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 6382.0
+      },
+      {
+        "time": 1797796848.602266,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 6669.0
+      },
+      {
+        "time": 1797796849.106177,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 6949.0
+      },
+      {
+        "time": 1797796849.61033,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 7234.0
+      },
+      {
+        "time": 1797796850.114439,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 7520.0
+      },
+      {
+        "time": 1797796850.6179671,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 7797.0
+      },
+      {
+        "time": 1797796851.121472,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 8087.0
+      },
+      {
+        "time": 1797796851.628425,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 8369.0
+      },
+      {
+        "time": 1797796852.13762,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 8643.0
+      },
+      {
+        "time": 1797796852.6426282,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 8946.0
+      },
+      {
+        "time": 1797796853.147419,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 9238.0
+      },
+      {
+        "time": 1797796853.651094,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 9511.0
+      },
+      {
+        "time": 1797796854.1553469,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 9800.0
+      },
+      {
+        "time": 1797796854.6633868,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 10052.0
+      },
+      {
+        "time": 1797796855.169462,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 10382.0
+      },
+      {
+        "time": 1797796855.6752598,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 10569.0
+      },
+      {
+        "time": 1797796856.181751,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 10939.0
+      },
+      {
+        "time": 1797796856.6920772,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 11254.0
+      },
+      {
+        "time": 1797796857.198573,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 11542.0
+      },
+      {
+        "time": 1797796857.702369,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 11827.0
+      },
+      {
+        "time": 1797796858.209665,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 12096.0
+      },
+      {
+        "time": 1797796858.716757,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 12390.0
+      },
+      {
+        "time": 1797796859.22492,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 12684.0
+      },
+      {
+        "time": 1797796859.730714,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 12962.0
+      },
+      {
+        "time": 1797796860.236685,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 13251.0
+      },
+      {
+        "time": 1797796860.740402,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 13538.0
+      },
+      {
+        "time": 1797796861.244067,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 13824.0
+      },
+      {
+        "time": 1797796861.749484,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 14109.0
+      },
+      {
+        "time": 1797796862.255357,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 14391.0
+      },
+      {
+        "time": 1797796862.7595851,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 14667.0
+      },
+      {
+        "time": 1797796863.2633998,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 14955.0
+      },
+      {
+        "time": 1797796863.768946,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 15235.0
+      },
+      {
+        "time": 1797796864.272873,
+        "model_in_flight": 32.0,
+        "model_rejected_total": 15525.0
+      },
+      {
+        "time": 1797796864.787306,
+        "model_in_flight": 13.0,
+        "model_rejected_total": 15755.0
+      },
+      {
+        "time": 1797796865.4730198,
+        "model_in_flight": 13.0,
+        "model_rejected_total": 15843.0
+      },
+      {
+        "time": 1797796866.075624,
+        "model_in_flight": 30.0,
+        "model_rejected_total": 16271.0
+      },
+      {
+        "time": 1797796866.585881,
+        "model_in_flight": 11.0,
+        "model_rejected_total": 16621.0
+      },
+      {
+        "time": 1797796867.102994,
+        "model_in_flight": 0.0,
+        "model_rejected_total": 16621.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+# Optional, official Grafana remote renderer for reproducible dashboard PNGs.
+services:
+  grafana:
+    environment:
+      GF_RENDERING_SERVER_URL: http://renderer:8081/render
+      GF_RENDERING_CALLBACK_URL: http://grafana:3000/
+  renderer:
+    image: grafana/grafana-image-renderer@sha256:e519890474fa5d3f2cf636444b29766d5cae3d3cbad93cba74c0321403d1ec76
